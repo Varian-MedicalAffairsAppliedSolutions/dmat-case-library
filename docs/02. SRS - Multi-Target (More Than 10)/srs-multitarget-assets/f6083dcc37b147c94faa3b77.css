@@ -1,0 +1,48 @@
+
+header .publication-panel{margin:24px 0 20px;padding:20px;background:#f6f7f8;border:1px solid #e1e4e7;border-left:3px solid #ec6602;text-align:left}
+header .publication-panel .publication-use-note,header .publication-panel .report-use-disclaimer{display:block;margin:0 0 14px;padding:0;border:0;background:transparent;color:#444;font-size:15px;line-height:1.65;font-weight:400;letter-spacing:normal}
+header .publication-panel .publication-technology-note{margin:0;color:#555;font-size:15px;line-height:1.65}
+header .publication-panel .disclosure-paragraph{display:block;margin:0 0 12px}
+header .publication-panel .disclosure-regulatory{display:block;margin:18px 0 0;color:#333;font-weight:700}
+header .library-title{font-size:38px;line-height:1.15;margin:0 0 10px}
+header .library-subtitle{font-size:22px;line-height:1.35;margin:0 0 22px;color:#555}
+header .library-introduction{font-size:16px;line-height:1.65;margin:0 0 26px;color:#555}
+@media(max-width:600px){header .library-title{font-size:30px}header .library-subtitle{font-size:20px}header .publication-panel{padding:16px}}
+
+/* Keep the complete anatomical figure compact on laptop and smaller screens. */
+.library-index main{padding-top:28px}
+.library-index header{padding-bottom:12px}
+.library-index header .library-subtitle{margin-bottom:16px}
+.library-index header .library-introduction{line-height:1.5;margin-bottom:16px}
+.library-index header .publication-panel{margin:16px 0 12px;padding:14px 18px}
+.library-index header .publication-panel .publication-use-note{margin-bottom:8px;line-height:1.5}
+.library-index header .publication-panel .publication-technology-note{line-height:1.5}
+.library-index header .publication-panel .disclosure-paragraph{margin-bottom:7px}
+.library-index header .publication-panel .disclosure-regulatory{margin-top:10px}
+.library-index .layout{margin-top:20px}
+.library-index .hint{margin-bottom:12px}
+.library-index .anatomy{min-height:0;padding:12px;grid-template-columns:140px 1fr}
+.library-index .body-map{width:100%;height:290px;display:block}
+.library-index .anatomy nav{gap:3px}
+.library-index .anatomy nav button{padding:7px 10px;min-height:36px}
+@media(max-height:850px) and (min-width:721px){
+ .library-index main{padding-top:18px}
+ .library-index header .library-title{font-size:34px;margin-bottom:6px}
+ .library-index header .library-subtitle{font-size:20px;margin-bottom:12px}
+ .library-index header .library-introduction{margin-bottom:12px}
+ .library-index header .publication-panel{margin:12px 0 8px;padding:10px 14px}
+ .library-index header .publication-panel .publication-use-note,.library-index header .publication-panel .publication-technology-note{font-size:14px;line-height:1.45}
+ .library-index header .publication-panel .disclosure-paragraph{margin-bottom:5px}
+ .library-index header .publication-panel .disclosure-regulatory{margin-top:8px}
+ .library-index .layout{margin-top:14px}
+ .library-index .body-map{height:240px}
+ .library-index .anatomy{grid-template-columns:120px 1fr;padding:8px 12px}
+ .library-index .anatomy nav{gap:2px}
+ .library-index .anatomy nav button{min-height:30px;padding:4px 10px}
+}
+@media(max-width:720px){
+ .library-index header .publication-panel{padding:12px 14px}
+ .library-index .anatomy{grid-template-columns:minmax(100px,140px) minmax(0,1fr)}
+ .library-index .body-map{height:270px}
+ .library-index .anatomy nav button{min-height:40px}
+}

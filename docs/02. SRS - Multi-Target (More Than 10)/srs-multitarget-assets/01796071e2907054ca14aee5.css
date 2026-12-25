@@ -1,0 +1,142 @@
+html{scroll-behavior:smooth}
+:is(body.web-report,.case-report) header{padding-bottom:20px;border-bottom:0}
+:is(body.web-report,.case-report) header h1{font-size:28px!important;line-height:1.25!important;margin:12px 0 8px}
+:is(body.web-report,.case-report) header .subtitle{margin:0 0 22px;color:#59616a}
+:is(body.web-report,.case-report) header .publication-panel{margin:20px 0 0;border:1px solid #dce1e5;border-left:3px solid #ec6602;background:#f7f8f9;padding:16px 20px}
+:is(body.web-report,.case-report) header .publication-panel .report-use-disclaimer{border:0!important;background:transparent!important;padding:0!important;margin:0 0 10px!important;color:#424950!important;font-weight:400}
+:is(body.web-report,.case-report) header .publication-panel .publication-technology-note{margin:0!important}
+:is(body.web-report,.case-report) .report-section-nav{position:sticky;top:0;z-index:100;display:flex;gap:4px;overflow-x:auto;background:#fff;border-top:1px solid #dce1e5;border-bottom:1px solid #dce1e5;padding:8px 0;margin:8px 0 28px;scrollbar-width:thin}
+:is(body.web-report,.case-report) .report-section-nav a{display:block;flex:0 0 auto;padding:9px 12px;text-decoration:none;color:#4b535b;font-size:14px!important;line-height:1.4!important;border-bottom:2px solid transparent}
+:is(body.web-report,.case-report) .report-section-nav a:hover{background:#f4f5f6;color:#222}
+:is(body.web-report,.case-report) .report-section-nav a[aria-current]{color:#a44600;border-bottom-color:#ec6602;background:#fff7f0}
+:is(body.web-report,.case-report) .report-section-nav a:focus-visible,:is(body.web-report,.case-report) summary:focus-visible{outline:2px solid #a44600;outline-offset:3px}
+:is(body.web-report,.case-report)>section[data-report-section]{margin:0 0 36px;padding-top:18px;border-top:1px solid #e2e6e9;scroll-margin-top:90px}
+:is(body.web-report,.case-report)>section[data-report-section]>details>summary{padding:8px 0 14px}
+:is(body.web-report,.case-report) details>summary{cursor:pointer;padding-top:8px;padding-bottom:8px}
+:is(body.web-report,.case-report) details>summary:hover{background:#fafbfc}
+:is(body.web-report,.case-report) .report-fold-content{padding-top:14px;padding-bottom:8px}
+:is(body.web-report,.case-report) :is(.clinical-goal-comparison,.dvh-unified,.dvh-compact-layout,.dose-volume-card,.dose-sync-card,.spec-card){border-color:#dce1e5!important}
+:is(body.web-report,.case-report) .clinical-goal-comparison{padding:14px}
+:is(body.web-report,.case-report) .dvh-compact-layout{padding:16px}
+:is(body.web-report,.case-report) .dose-card-controls{padding:5px 6px}
+:is(body.web-report,.case-report) .publication-reference{border-top:1px solid #e2e6e9;padding-top:16px}
+@media(max-width:720px){:is(body.web-report,.case-report) header h1{font-size:24px!important}:is(body.web-report,.case-report) .report-section-nav{margin-bottom:20px}:is(body.web-report,.case-report) .report-section-nav a{padding:8px 10px}:is(body.web-report,.case-report) header .publication-panel{padding:14px}:is(body.web-report,.case-report) .dvh-compact-layout{padding:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Apply the same hierarchy when supporting sections are expanded. */
+:is(body.web-report,.case-report) .report-fold-content>details,
+:is(body.web-report,.case-report) .dvh-reading-help{margin:14px 0;border:1px solid #dce1e5;background:#fff}
+:is(body.web-report,.case-report) .report-fold-content>details>summary,
+:is(body.web-report,.case-report) .dvh-reading-help>summary{padding:12px 14px;background:#f7f8f9;border-bottom:1px solid transparent;min-height:44px}
+:is(body.web-report,.case-report) .report-fold-content>details[open]>summary,
+:is(body.web-report,.case-report) .dvh-reading-help[open]>summary{border-bottom-color:#dce1e5}
+:is(body.web-report,.case-report) .report-fold-content>details>summary:hover,
+:is(body.web-report,.case-report) .dvh-reading-help>summary:hover{background:#eef1f3}
+:is(body.web-report,.case-report) .report-fold-content>details>.report-fold-content{padding:16px}
+:is(body.web-report,.case-report) .report-fold-content>details>p,
+:is(body.web-report,.case-report) .report-fold-content>details>ul,
+:is(body.web-report,.case-report) .report-fold-content>details>ol{margin:14px 16px}
+:is(body.web-report,.case-report) .report-fold-content>details>.table-scroll{padding:12px}
+:is(body.web-report,.case-report) .report-table-scroll{max-width:100%;overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}
+:is(body.web-report,.case-report) [data-report-section="technical-details"] .report-table-scroll{border:1px solid #dce1e5}
+:is(body.web-report,.case-report) :is(.template-summary,.plan-comparison-table,.directive-table,.field-summary-table,.efficiency-table,.score-summary-table){border-color:#dce1e5!important;margin-top:12px;margin-bottom:18px}
+:is(body.web-report,.case-report) :is(.template-summary,.plan-comparison-table,.directive-table,.field-summary-table,.efficiency-table,.score-summary-table) :is(td,th){border-color:#dce1e5!important;padding:9px 12px!important;vertical-align:top}
+:is(body.web-report,.case-report) [data-report-section="technical-details"] h3{margin-top:24px;margin-bottom:12px}
+:is(body.web-report,.case-report) [data-report-section="technical-details"] summary h3{margin:0}
+:is(body.web-report,.case-report) [data-report-section="technical-details"] :is(p,li){line-height:1.6!important}
+:is(body.web-report,.case-report) [data-report-section="technical-details"] li+li{margin-top:8px}
+:is(body.web-report,.case-report) .bibliography{padding-left:24px}
+:is(body.web-report,.case-report) :is(.scorecard-method,.traffic-count-fold,.dvh-reading-help){border-color:#dce1e5!important}
+@media(max-width:720px){:is(body.web-report,.case-report) .report-fold-content>details>.report-fold-content{padding:12px}:is(body.web-report,.case-report) :is(.template-summary,.plan-comparison-table,.directive-table,.field-summary-table,.efficiency-table,.score-summary-table) :is(td,th){padding:8px!important}}
+/* Neutral table framing keeps the scientific result colors prominent. */
+:is(body.web-report,.case-report) table{border-color:#dce1e5!important;border-top:3px solid #ec6602!important}
+:is(body.web-report,.case-report) table th,:is(body.web-report,.case-report) table td{border-color:#dce1e5!important}
+:is(body.web-report,.case-report) table thead th{background:#e9eef2!important;color:#26323b!important;border-color:#cdd6dd!important;text-shadow:none!important;padding:13px 14px!important}
+:is(body.web-report,.case-report) table thead .endpoint-plan-group-heading{background:#dde5eb!important}
+:is(body.web-report,.case-report) table thead .endpoint-plan-group-heading:last-child{background:#edf1f4!important}
+:is(body.web-report,.case-report) table tbody th{background:#f3f5f6!important;color:#26323b!important}
+:is(body.web-report,.case-report) table tbody td:not(.attainment-green):not(.attainment-yellow):not(.attainment-red):not(.attainment-gray){background:#fff!important;color:#26323b!important}
+:is(body.web-report,.case-report) table tbody tr:nth-child(even) td:not(.attainment-green):not(.attainment-yellow):not(.attainment-red):not(.attainment-gray){background:#f4f6f7!important}
+:is(body.web-report,.case-report) table :is(td,th){padding:11px 14px!important}
+:is(body.web-report,.case-report) .dosimetric-table tbody tr.endpoint-data-row :is(td,th){border-bottom-color:#dce1e5!important}
+:is(body.web-report,.case-report) .dosimetric-table tbody tr.report-structure-start :is(td,th){border-top:2px solid #b9c2c9!important}
+/* Breathing room in both expanded content and collapsed-section headers. */
+:is(body.web-report,.case-report) header .publication-panel{padding:20px 24px}
+:is(body.web-report,.case-report) .report-fold-content>details>summary,
+:is(body.web-report,.case-report) .dvh-reading-help>summary{padding:14px 18px}
+:is(body.web-report,.case-report) .report-fold-content>details>.report-fold-content{padding:20px 24px}
+:is(body.web-report,.case-report) .report-fold-content>details>.table-scroll{padding:18px}
+:is(body.web-report,.case-report) .clinical-goal-comparison{padding:20px}
+:is(body.web-report,.case-report) .dvh-compact-layout{padding:20px;gap:22px}
+:is(body.web-report,.case-report) .spec-card{padding:18px}
+:is(body.web-report,.case-report) .report-table-scroll{padding:14px}
+:is(body.web-report,.case-report) .scorecard-method>p,
+:is(body.web-report,.case-report) .scorecard-method>ul,
+:is(body.web-report,.case-report) .dvh-reading-help>p,
+:is(body.web-report,.case-report) .dvh-reading-help>ul{margin:16px 20px}
+@media(max-width:720px){
+ :is(body.web-report,.case-report) header .publication-panel{padding:16px}
+ :is(body.web-report,.case-report) .report-fold-content>details>.report-fold-content{padding:16px}
+ :is(body.web-report,.case-report) .report-fold-content>details>.table-scroll,:is(body.web-report,.case-report) .report-table-scroll{padding:12px}
+ :is(body.web-report,.case-report) .clinical-goal-comparison,:is(body.web-report,.case-report) .dvh-compact-layout{padding:14px}
+ :is(body.web-report,.case-report) table :is(td,th),:is(body.web-report,.case-report) table thead th{padding:10px 12px!important}
+}
+/* One section boundary; shared full-width table alignment inside it. */
+:is(body.web-report,.case-report) .spec-card{border:0!important;background:transparent;padding:0!important;margin:22px 0}
+:is(body.web-report,.case-report) .spec-card+.spec-card{border-top:1px solid #e2e6e9!important;padding-top:20px!important}
+:is(body.web-report,.case-report) .spec-card h3{margin-top:0}
+:is(body.web-report,.case-report) .report-table-scroll,
+:is(body.web-report,.case-report) [data-report-section="technical-details"] .report-table-scroll{border:0!important;padding:0!important;margin:14px 0;width:100%;max-width:100%;box-sizing:border-box}
+:is(body.web-report,.case-report) :is(.table-scroll,.efficiency-table-wrap,.field-summary-scroll){width:100%;max-width:100%;box-sizing:border-box}
+:is(body.web-report,.case-report) table,
+:is(body.web-report,.case-report) table.score-summary-table,
+:is(body.web-report,.case-report) table.template-summary,
+:is(body.web-report,.case-report) table.efficiency-table,
+:is(body.web-report,.case-report) table.dosimetric-table{width:100%!important;min-width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;box-sizing:border-box}
+:is(body.web-report,.case-report) .report-fold-content>details>.table-scroll{padding:18px!important}
+:is(body.web-report,.case-report) .score-summary-table .score-summary-value{background:var(--report-row-background,#fff)!important}
+/* Remove redundant inner frames without removing scrolling or table gridlines. */
+:is(body.web-report,.case-report) [data-report-section="technical-details"] :is(.table-scroll,.field-summary-scroll,.plan-comparison-scroll,.plan-specification-comparison,.reported-field-display,.spec-grid,.report-composable-subsection){border:0!important;box-shadow:none!important;background:transparent}
+:is(body.web-report,.case-report) [data-report-section="technical-details"] :is(.table-scroll,.field-summary-scroll,.plan-comparison-scroll){padding:0!important}
+:is(body.web-report,.case-report) .spec-card{box-shadow:none!important}
+:is(body.web-report,.case-report) .report-fold-content>details .report-table-scroll{border:0!important;box-shadow:none!important}
+/* Text bodies inside disclosure boxes need their own inset, not just summary padding. */
+:is(body.web-report,.case-report) details.dvh-reading-help>div{padding:18px 20px!important;margin:0!important;line-height:1.6!important;box-sizing:border-box}
+:is(body.web-report,.case-report) details.dvh-reading-help>summary{padding:14px 20px!important}
+:is(body.web-report,.case-report) details.scorecard-method>div{padding:18px 20px!important;box-sizing:border-box}
+:is(body.web-report,.case-report) details.dvh-reading-help{overflow:hidden}
+@media(max-width:720px){:is(body.web-report,.case-report) details.dvh-reading-help>div,:is(body.web-report,.case-report) details.scorecard-method>div{padding:14px 16px!important}:is(body.web-report,.case-report) details.dvh-reading-help>summary{padding:12px 16px!important}}
+/* Native IOE goal status is encoded in text color; its row fills remain neutral. */
+:is(body.web-report,.case-report) table.technical-goal-table tbody td{background:var(--report-row-background,#fff)!important}
+/* References use neutral labels and notes, not orange status-like highlights. */
+:is(body.web-report,.case-report) .source-tag{display:inline-block;background:#edf1f4!important;color:#36434e!important;border:1px solid #dce1e5!important;padding:3px 7px;line-height:1.5}
+:is(body.web-report,.case-report) .privacy-note{background:#f6f8f9!important;color:#424950!important;border:1px solid #dce1e5!important;border-left:3px solid #b9c2c9!important;padding:14px 18px!important;margin-top:24px}
+:is(body.web-report,.case-report) [data-report-fold="scoring-references"] table{border-top-color:#cbd4db!important}
+
+/* Reserve readable goal columns; let many-plan tables scroll instead of squeezing them. */
+:is(body.web-report,.case-report) table.dosimetric-table[data-endpoint-widths="balanced"]{table-layout:fixed!important;width:100%!important;min-width:var(--endpoint-table-min-width)!important}
+:is(body.web-report,.case-report) table.dosimetric-table[data-endpoint-widths="balanced"] :is(th,td){overflow-wrap:anywhere;white-space:normal}
+:is(body.web-report,.case-report) table.dosimetric-table[data-endpoint-widths="balanced"] tbody td:nth-child(n+4):nth-child(-n+6){overflow-wrap:normal}
+
+:is(body.web-report,.case-report) .efficiency-footnotes{background:#f6f8f9!important;border:1px solid #dce1e5!important;border-left:3px solid #b9c2c9!important;padding:16px 20px!important;color:#424950}
+:is(body.web-report,.case-report) .dvh-toggle-panel{background:#f6f8f9!important;border:1px solid #dce1e5!important;padding:16px!important}
+
+:is(body.web-report,.case-report) :is(.dvh-plan-actions,.dvh-structure-actions){display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+:is(body.web-report,.case-report) .dvh-structure-actions p{flex-basis:100%;margin:0 0 4px}
+:is(body.web-report,.case-report) :is(.dvh-plan-actions,.dvh-structure-actions) button{min-height:36px;padding:6px 12px;border:1px solid #b9c2c9;background:#fff;color:#36434e;cursor:pointer}
+:is(body.web-report,.case-report) :is(.dvh-plan-actions,.dvh-structure-actions) button:hover{background:#e9eef2}
+:is(body.web-report,.case-report) :is(.dvh-plan-actions,.dvh-structure-actions) button:focus-visible{outline:2px solid #a44600;outline-offset:2px}
+
+:is(body.web-report,.case-report) .dvh-fast-tooltip,body .dvh-fast-tooltip{position:fixed;z-index:10000;pointer-events:none;max-width:min(360px,calc(100vw - 16px));padding:8px 11px;border:1px solid #bbc5cd;border-radius:3px;background:#fff;color:#26323b;font:13px/1.4 Arial,sans-serif!important;white-space:pre-line;overflow-wrap:anywhere;box-shadow:0 2px 8px #0002}
+.dvh-fast-tooltip[hidden]{display:none!important}
+
+/* Identical action rows for plans and structures, regardless of legacy flex rules. */
+:is(body.web-report,.case-report) .dvh-toggle-panel :is(.dvh-plan-actions,.dvh-structure-actions){display:grid!important;grid-template-columns:68px 68px!important;justify-content:start!important;align-items:start!important;gap:8px!important;margin:8px 0 12px!important;width:100%!important}
+:is(body.web-report,.case-report) .dvh-toggle-panel .dvh-structure-actions p{grid-column:1 / -1!important;margin:0 0 4px!important;width:100%!important}
+:is(body.web-report,.case-report) .dvh-toggle-panel :is(.dvh-plan-actions,.dvh-structure-actions) button{width:68px!important;min-width:68px!important;max-width:68px!important;height:36px!important;min-height:36px!important;margin:0!important;padding:6px 8px!important;justify-self:start!important;box-sizing:border-box!important;white-space:nowrap!important;text-align:center!important}
+:is(body.web-report,.case-report) .dvh-toggle-panel :is(.dvh-plan-actions,.dvh-structure-actions) button[data-dvh-bulk-visible="true"]{grid-column:1!important}
+:is(body.web-report,.case-report) .dvh-toggle-panel :is(.dvh-plan-actions,.dvh-structure-actions) button[data-dvh-bulk-visible="false"]{grid-column:2!important}
+
+/* Subsection disclosure bars remain visually subordinate to numbered sections. */
+:is(body.web-report,.case-report) .report-fold-content details > summary{padding:8px 14px!important;min-height:40px!important;box-sizing:border-box;line-height:1.3!important}
+:is(body.web-report,.case-report) .report-fold-content details > summary :is(h3,h4,h5,h6){margin:0!important;font-size:14pt!important;line-height:1.3!important}
+:is(body.web-report,.case-report) .report-fold-content details > summary :is(h3,h4,h5,h6) *{font-size:inherit!important;line-height:inherit!important}
